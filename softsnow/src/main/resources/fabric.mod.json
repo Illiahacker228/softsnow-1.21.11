@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "softsnow",
+  "version": "1.0.0",
+  "name": "Soft Snow",
+  "description": "Объёмный мягкий снег и следы",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.softsnow.SoftSnow"
+    ],
+    "modmenu": [
+      "com.example.softsnow.ModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "modmenu": ">=17.0.0-beta.1"
+  }
+}
